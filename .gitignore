@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# Model files
+*.pth
+*.pt
+*.onnx
+
+# Output videos
+outputs/
+*.mp4
+*.avi
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
